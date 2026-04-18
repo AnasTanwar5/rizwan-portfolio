@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizwan Mulla — Full Stack Developer & Computer Engineer</title>
+    <meta name="description" content="Portfolio of Rizwan Mulla, a full stack developer and computer engineer building thoughtful, performant web products end-to-end.">
+    <meta name="author" content="Rizwan Mulla">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rizwan Mulla — Full Stack Developer">
+    <meta property="og:description" content="Computer engineer crafting full stack web experiences.">
+    <meta property="og:image" content="assets/rizwan.jpeg">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Project Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        // Tailwind Configuration
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: 'var(--background)',
+                        foreground: 'var(--foreground)',
+                        card: 'var(--card)',
+                        'card-foreground': 'var(--card-foreground)',
+                        primary: 'var(--primary)',
+                        'primary-foreground': 'var(--primary-foreground)',
+                        muted: 'var(--muted)',
+                        'muted-foreground': 'var(--muted-foreground)',
+                        accent: 'var(--accent)',
+                        border: 'var(--border)',
+                    },
+                    fontFamily: {
+                        display: ['Fraunces', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="grain">
+    <!-- NAV -->
+    <header class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[oklch(0.18_0.015_40_/_0.6)] border-b border-border/50">
+        <nav class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+            <a href="#top" class="font-display text-xl tracking-tight">
+                Rizwan<span class="text-primary">.</span>
+            </a>
+            <ul class="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
+                <li><a href="#work" class="hover:text-foreground transition-smooth">Work</a></li>
+                <li><a href="#about" class="hover:text-foreground transition-smooth">About</a></li>
+                <li><a href="#stack" class="hover:text-foreground transition-smooth">Stack</a></li>
+                <li><a href="#contact" class="hover:text-foreground transition-smooth">Contact</a></li>
+            </ul>
+            <a
+                href="#contact"
+                class="text-sm px-4 py-2 rounded-full bg-primary text-primary-foreground font-medium hover:shadow-glow transition-smooth"
+            >
+                Let's talk
+            </a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="top" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32">
+        <div class="absolute inset-0 bg-gradient-glow pointer-events-none"></div>
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-8">
+                <div class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.3em] text-muted-foreground">
+                    <span class="h-px w-8 bg-primary"></span>
+                    Full Stack Developer
+                </div>
+                <h1 class="font-display text-5xl sm:text-6xl lg:text-8xl leading-[0.95] text-balance">
+                    Building <em class="text-primary not-italic font-light italic">software</em> that
+                    feels considered, end&nbsp;to&nbsp;end.
+                </h1>
+                <p class="text-lg text-muted-foreground max-w-xl leading-relaxed">
+                    I'm <span class="text-foreground">Rizwan Mulla</span> — a computer engineer who
+                    ships full stack web products. From database schemas to pixel-perfect interfaces, I
+                    care about the whole craft.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-4">
+                    <a
+                        href="#work"
+                        class="px-6 py-3 rounded-full bg-gradient-warm text-primary-foreground font-medium shadow-glow hover:scale-[1.02] transition-smooth"
+                    >
+                        View selected work
+                    </a>
+                    <a
+                        href="#contact"
+                        class="px-6 py-3 rounded-full border border-border text-foreground hover:bg-card transition-smooth"
+                    >
+                        Get in touch →
+                    </a>
+                </div>
+                <div class="flex gap-10 pt-10 text-sm">
+                    <div>
+                        <div class="font-display text-3xl text-primary">5+</div>
+                        <div class="text-xs uppercase tracking-widest text-muted-foreground mt-1">Years building</div>
+                    </div>
+                    <div>
+                        <div class="font-display text-3xl text-primary">30+</div>
+                        <div class="text-xs uppercase tracking-widest text-muted-foreground mt-1">Shipped projects</div>
+                    </div>
+                    <div>
+                        <div class="font-display text-3xl text-primary">∞</div>
+                        <div class="text-xs uppercase tracking-widest text-muted-foreground mt-1">Cups of chai</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 relative flex justify-center lg:justify-end">
+                <div class="relative w-56 sm:w-64 lg:w-72">
+                    <div class="absolute -inset-4 bg-gradient-warm opacity-25 blur-2xl rounded-full"></div>
+                    <div class="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-soft border border-border/60">
+                        <img
+                            src="assets/rizwan.jpeg"
+                            alt="Portrait of Rizwan Mulla, full stack developer"
+                            class="w-full h-full object-cover"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-[oklch(0.18_0.015_40_/_0.8)] via-transparent to-transparent"></div>
+                        <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-[10px] uppercase tracking-widest">
+                            <span class="text-foreground/90">Mumbai</span>
+                            <span class="px-2 py-0.5 rounded-full bg-primary text-primary-foreground">
+                                ● Open
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="border-y border-border/50 py-6 overflow-hidden">
+        <div class="flex gap-12 whitespace-nowrap animate-scroll font-display text-2xl">
+            <!-- Repeated twice for seamless loop -->
+            <span class="flex items-center gap-12 text-muted-foreground">TypeScript <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">React <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">Node.js <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">PostgreSQL <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">AWS <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">Next.js <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">Python <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">Docker <span class="text-primary">✦</span></span>
+            <!-- Repeat -->
+            <span class="flex items-center gap-12 text-muted-foreground">TypeScript <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">React <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">Node.js <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">PostgreSQL <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">AWS <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">Next.js <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">Python <span class="text-primary">✦</span></span>
+            <span class="flex items-center gap-12 text-muted-foreground">Docker <span class="text-primary">✦</span></span>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-28 lg:py-40">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-16">
+            <div class="lg:col-span-4">
+                <p class="text-xs uppercase tracking-[0.3em] text-primary">About</p>
+                <h2 class="font-display text-4xl lg:text-5xl mt-4">A quiet obsession with craft.</h2>
+            </div>
+            <div class="lg:col-span-8 space-y-6 text-lg text-muted-foreground leading-relaxed">
+                <p>
+                    I'm a computer engineer with a background in building production-grade web
+                    applications. I work across the stack — designing data models, writing the API,
+                    shaping the UI, and keeping the lights on in production.
+                </p>
+                <p>
+                    My favorite projects sit at the intersection of <span class="text-foreground">solid engineering</span> and
+                    <span class="text-foreground">considered design</span>. I believe the best software
+                    feels obvious — and obvious takes a lot of work.
+                </p>
+                <p>
+                    When I'm not at the keyboard, you'll find me reading about distributed systems,
+                    tinkering with side projects, or hunting for the city's best filter coffee.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="py-28 lg:py-40 border-t border-border/50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <div class="flex items-end justify-between mb-16 flex-wrap gap-6">
+                <div>
+                    <p class="text-xs uppercase tracking-[0.3em] text-primary">Selected Work</p>
+                    <h2 class="font-display text-4xl lg:text-6xl mt-4">Things I've built.</h2>
+                </div>
+                <p class="text-muted-foreground max-w-sm">
+                    A handful of projects spanning SaaS, infrastructure tooling, and developer experience.
+                </p>
+            </div>
+
+            <div class="space-y-px border-y border-border/50">
+                <!-- Project 01 -->
+                <article class="group grid grid-cols-12 gap-4 py-8 border-b border-border/50 last:border-b-0 hover:bg-card/40 transition-smooth px-2 cursor-pointer">
+                    <div class="col-span-2 lg:col-span-1 font-mono text-sm text-muted-foreground pt-2">01</div>
+                    <div class="col-span-10 lg:col-span-6">
+                        <h3 class="font-display text-2xl lg:text-3xl group-hover:text-primary transition-smooth">Ledger — SaaS Finance Platform</h3>
+                        <p class="text-muted-foreground mt-2 max-w-xl">Multi-tenant accounting platform with real-time ledger, role-based access and Stripe billing.</p>
+                    </div>
+                    <div class="col-span-12 lg:col-span-4 flex flex-wrap items-start gap-2 pt-2">
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">Next.js</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">Postgres</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">Stripe</span>
+                    </div>
+                    <div class="col-span-12 lg:col-span-1 flex lg:justify-end items-start pt-2">
+                        <span class="text-primary text-2xl group-hover:translate-x-1 transition-smooth">→</span>
+                    </div>
+                </article>
+
+                <!-- Project 02 -->
+                <article class="group grid grid-cols-12 gap-4 py-8 border-b border-border/50 last:border-b-0 hover:bg-card/40 transition-smooth px-2 cursor-pointer">
+                    <div class="col-span-2 lg:col-span-1 font-mono text-sm text-muted-foreground pt-2">02</div>
+                    <div class="col-span-10 lg:col-span-6">
+                        <h3 class="font-display text-2xl lg:text-3xl group-hover:text-primary transition-smooth">Pulse — Realtime Analytics</h3>
+                        <p class="text-muted-foreground mt-2 max-w-xl">Event ingestion pipeline serving sub-second dashboards over millions of daily events.</p>
+                    </div>
+                    <div class="col-span-12 lg:col-span-4 flex flex-wrap items-start gap-2 pt-2">
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">Node</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">Kafka</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">ClickHouse</span>
+                    </div>
+                    <div class="col-span-12 lg:col-span-1 flex lg:justify-end items-start pt-2">
+                        <span class="text-primary text-2xl group-hover:translate-x-1 transition-smooth">→</span>
+                    </div>
+                </article>
+
+                <!-- Project 03 -->
+                <article class="group grid grid-cols-12 gap-4 py-8 border-b border-border/50 last:border-b-0 hover:bg-card/40 transition-smooth px-2 cursor-pointer">
+                    <div class="col-span-2 lg:col-span-1 font-mono text-sm text-muted-foreground pt-2">03</div>
+                    <div class="col-span-10 lg:col-span-6">
+                        <h3 class="font-display text-2xl lg:text-3xl group-hover:text-primary transition-smooth">Atlas — Internal Dev Portal</h3>
+                        <p class="text-muted-foreground mt-2 max-w-xl">Developer platform unifying services, docs, and on-call workflows for engineering teams.</p>
+                    </div>
+                    <div class="col-span-12 lg:col-span-4 flex flex-wrap items-start gap-2 pt-2">
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">React</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">GraphQL</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-border text-muted-foreground">K8s</span>
+                    </div>
+                    <div class="col-span-12 lg:col-span-1 flex lg:justify-end items-start pt-2">
+                        <span class="text-primary text-2xl group-hover:translate-x-1 transition-smooth">→</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="py-28 lg:py-40 border-t border-border/50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <div class="max-w-2xl mb-16">
+                <p class="text-xs uppercase tracking-[0.3em] text-primary">Toolkit</p>
+                <h2 class="font-display text-4xl lg:text-6xl mt-4">The stack I reach for.</h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Frontend -->
+                <div class="p-6 rounded-2xl bg-card border border-border/60 hover:border-primary/50 transition-smooth">
+                    <p class="text-xs uppercase tracking-widest text-primary mb-4">Frontend</p>
+                    <ul class="space-y-2">
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> React</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Next.js</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> TypeScript</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Tailwind</li>
+                    </ul>
+                </div>
+                <!-- Backend -->
+                <div class="p-6 rounded-2xl bg-card border border-border/60 hover:border-primary/50 transition-smooth">
+                    <p class="text-xs uppercase tracking-widest text-primary mb-4">Backend</p>
+                    <ul class="space-y-2">
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Node.js</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Express</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Python</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> GraphQL</li>
+                    </ul>
+                </div>
+                <!-- Database -->
+                <div class="p-6 rounded-2xl bg-card border border-border/60 hover:border-primary/50 transition-smooth">
+                    <p class="text-xs uppercase tracking-widest text-primary mb-4">Database</p>
+                    <ul class="space-y-2">
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> PostgreSQL</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> MongoDB</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Redis</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Prisma</li>
+                    </ul>
+                </div>
+                <!-- DevOps -->
+                <div class="p-6 rounded-2xl bg-card border border-border/60 hover:border-primary/50 transition-smooth">
+                    <p class="text-xs uppercase tracking-widest text-primary mb-4">DevOps</p>
+                    <ul class="space-y-2">
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Docker</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> AWS</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> CI/CD</li>
+                        <li class="text-foreground flex items-center gap-2"><span class="h-1 w-1 rounded-full bg-primary"></span> Linux</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-28 lg:py-40 border-t border-border/50 relative">
+        <div class="absolute inset-0 bg-gradient-glow pointer-events-none opacity-50"></div>
+        <div class="relative max-w-4xl mx-auto px-6 lg:px-10 text-center space-y-8">
+            <p class="text-xs uppercase tracking-[0.3em] text-primary">Contact</p>
+            <h2 class="font-display text-5xl lg:text-7xl text-balance">
+                Have a project in mind? <em class="text-primary font-light italic">Let's build it.</em>
+            </h2>
+            <p class="text-lg text-muted-foreground max-w-xl mx-auto">
+                I'm currently taking on new full stack projects and freelance collaborations.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a
+                    href="mailto:rizwan@example.com"
+                    class="px-8 py-4 rounded-full bg-gradient-warm text-primary-foreground font-medium shadow-glow hover:scale-[1.02] transition-smooth"
+                >
+                    rizwan@example.com
+                </a>
+                <a
+                    href="#"
+                    class="px-8 py-4 rounded-full border border-border hover:bg-card transition-smooth"
+                >
+                    Download CV
+                </a>
+            </div>
+            <div class="flex justify-center gap-8 pt-8 text-sm text-muted-foreground">
+                <a href="#" class="hover:text-primary transition-smooth">GitHub</a>
+                <a href="#" class="hover:text-primary transition-smooth">LinkedIn</a>
+                <a href="#" class="hover:text-primary transition-smooth">Twitter</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-border/50 py-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-wrap justify-between items-center gap-4 text-sm text-muted-foreground">
+            <span>© <span id="year">2026</span> Rizwan Mulla. Crafted with care.</span>
+            <span class="font-mono text-xs">v1.0 · India</span>
+        </div>
+    </footer>
+
+    <!-- Project Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
